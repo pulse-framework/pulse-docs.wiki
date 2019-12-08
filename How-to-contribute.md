@@ -13,3 +13,8 @@ The docs use Symantec Versioning so the documentation follows a MAJOR.MINOR.HOTF
 title: You must have a title
 ---
 Content goes here
+```
+
+# Theme
+
+These docs are built using (TailwindCSS)[https://tailwindcss.com]
