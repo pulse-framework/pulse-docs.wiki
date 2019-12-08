@@ -17,4 +17,6 @@ Content goes here
 
 # Theme
 
-These docs are built using (TailwindCSS)[https://tailwindcss.com]
+These docs are built using [TailwindCSS](https://tailwindcss.com)
+
+A good cheat sheet is located [Here](https://nerdcave.com/tailwind-cheat-sheet)
